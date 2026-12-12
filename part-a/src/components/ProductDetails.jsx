@@ -1,5 +1,8 @@
 import { useState } from "react";
+import { motion } from "framer-motion";
 import DataNotice from "./DataNotice.jsx";
+import HeroStage from "./HeroStage.jsx";
+import { ArrowIcon } from "./Icons.jsx";
 
 function formatInr(amount) {
   if (typeof amount !== "number" || Number.isNaN(amount)) {
@@ -12,6 +15,18 @@ function formatInr(amount) {
     maximumFractionDigits: 0,
   }).format(amount);
 }
+
+const ease = [0.22, 1, 0.36, 1];
+
+const copy = {
+  hidden: {},
+  show: { transition: { staggerChildren: 0.1, delayChildren: 0.2 } },
+};
+
+const line = {
+  hidden: { opacity: 0, y: 28 },
+  show: { opacity: 1, y: 0, transition: { duration: 0.7, ease } },
+};
 
 export default function ProductDetails({ product }) {
   const [imageFailed, setImageFailed] = useState(false);
@@ -28,27 +43,35 @@ export default function ProductDetails({ product }) {
 
   return (
     <section className="product-hero" aria-labelledby="product-name">
-      <div className="product-visual">
-        {product.image && !imageFailed ? (
-          <img
-            src={product.image}
-            alt={product.imageAlt || product.name || "Product image"}
-            onError={() => setImageFailed(true)}
-          />
+      <HeroStage
+        image={product.image}
+        alt={product.imageAlt}
+        name={product.name}
+        imageFailed={imageFailed}
+        onImageError={() => setImageFailed(true)}
+      />
+
+      <motion.div className="product-summary" variants={copy} initial="hidden" animate="show">
+        <motion.p className="eyebrow" variants={line}>
+          Daily Brew
+        </motion.p>
+        <motion.h1 id="product-name" variants={line}>
+          {product.name || "Product name unavailable"}
+        </motion.h1>
+        {product.size ? (
+          <motion.p className="product-size" variants={line}>
+            {product.size}
+          </motion.p>
         ) : (
-          <div className="image-fallback" role="img" aria-label={product.imageAlt || "Product image unavailable"}>
-            <span>{product.name || "Daily Brew"}</span>
-          </div>
+          <DataNotice message="Product size is missing." />
         )}
-      </div>
+        {product.summary ? (
+          <motion.p className="product-lead" variants={line}>
+            {product.summary}
+          </motion.p>
+        ) : null}
 
-      <div className="product-summary">
-        <p className="eyebrow">Daily Brew</p>
-        <h1 id="product-name">{product.name || "Product name unavailable"}</h1>
-        {product.size ? <p className="product-size">{product.size}</p> : <DataNotice message="Product size is missing." />}
-        {product.summary ? <p className="product-lead">{product.summary}</p> : null}
-
-        <div className="price-row">
+        <motion.div className="price-row" variants={line}>
           {price ? (
             <p className="price">
               <span className="visually-hidden">Selling price </span>
@@ -68,8 +91,18 @@ export default function ProductDetails({ product }) {
               Save {saved} ({percentOff}% off MRP)
             </p>
           ) : null}
-        </div>
-      </div>
+        </motion.div>
+
+        <motion.div className="cta-row" variants={line}>
+          <a className="btn btn-primary" href="#benefits">
+            Discover this brew
+            <ArrowIcon size={18} />
+          </a>
+          <a className="btn btn-ghost" href="#reviews">
+            Read reviews
+          </a>
+        </motion.div>
+      </motion.div>
     </section>
   );
 }

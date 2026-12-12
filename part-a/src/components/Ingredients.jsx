@@ -1,18 +1,27 @@
 import DataNotice from "./DataNotice.jsx";
+import { SectionHeading, Stagger, StaggerItem } from "./Reveal.jsx";
+import { CheckIcon } from "./Icons.jsx";
 
 export default function Ingredients({ ingredients }) {
   return (
-    <section className="section-block" aria-labelledby="ingredients-heading">
-      <h2 id="ingredients-heading">Ingredients</h2>
+    <div className="dark-panel" aria-labelledby="ingredients-heading">
+      <SectionHeading id="ingredients-heading" eyebrow="What is inside">
+        Ingredients
+      </SectionHeading>
       {Array.isArray(ingredients) && ingredients.length > 0 ? (
-        <ul className="plain-list">
+        <Stagger as="ul" className="ingredient-list">
           {ingredients.map((item) => (
-            <li key={item}>{item}</li>
+            <StaggerItem as="li" className="ingredient-chip" key={item}>
+              <span className="ingredient-check">
+                <CheckIcon size={16} />
+              </span>
+              {item}
+            </StaggerItem>
           ))}
-        </ul>
+        </Stagger>
       ) : (
         <DataNotice message="Ingredients are missing." />
       )}
-    </section>
+    </div>
   );
 }

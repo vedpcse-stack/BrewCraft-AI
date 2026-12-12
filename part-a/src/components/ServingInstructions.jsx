@@ -1,18 +1,23 @@
 import DataNotice from "./DataNotice.jsx";
+import { SectionHeading, Stagger, StaggerItem } from "./Reveal.jsx";
 
 export default function ServingInstructions({ steps }) {
   return (
-    <section className="section-block" aria-labelledby="serving-heading">
-      <h2 id="serving-heading">How to serve</h2>
+    <div className="dark-panel" aria-labelledby="serving-heading">
+      <SectionHeading id="serving-heading" eyebrow="Pour and enjoy">
+        How to serve
+      </SectionHeading>
       {Array.isArray(steps) && steps.length > 0 ? (
-        <ol className="serving-list">
+        <Stagger as="ol" className="serving-list">
           {steps.map((step) => (
-            <li key={step}>{step}</li>
+            <StaggerItem as="li" className="serving-step" key={step}>
+              <span>{step}</span>
+            </StaggerItem>
           ))}
-        </ol>
+        </Stagger>
       ) : (
         <DataNotice message="Serving instructions are missing." />
       )}
-    </section>
+    </div>
   );
 }

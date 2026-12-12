@@ -5,8 +5,8 @@
   "price": 540,
   "mrp": 600,
   "currency": "INR",
-  "image": "/images/classic-cold-brew.svg",
-  "imageAlt": "Illustrated bottle of Daily Brew Classic Cold Brew",
+  "image": "/images/classic-bottle.webp",
+  "imageAlt": "Bottle of Daily Brew Classic Cold Brew",
   "summary": "Ready-to-drink cold brew, steeped slowly and packed as six 200 ml bottles.",
   "benefits": [
     {

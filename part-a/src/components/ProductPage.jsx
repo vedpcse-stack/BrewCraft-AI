@@ -13,14 +13,18 @@ export default function ProductPage({ product }) {
 
   return (
     <article id="product" className="product-page">
-      <ProductDetails key={product.id || product.name} product={product} />
-      <Benefits benefits={product.benefits} />
-      <div className="detail-grid">
-        <Ingredients ingredients={product.ingredients} />
-        <ServingInstructions steps={product.serving} />
+      <div className="container">
+        <ProductDetails key={product.id || product.name} product={product} />
       </div>
-      <FAQs faqs={product.faqs} />
+      <Benefits benefits={product.benefits} />
+      <section id="ingredients" className="section section-dark" aria-label="Ingredients and serving">
+        <div className="container detail-grid">
+          <Ingredients ingredients={product.ingredients} />
+          <ServingInstructions steps={product.serving} />
+        </div>
+      </section>
       <Reviews reviews={product.reviews} />
+      <FAQs faqs={product.faqs} />
     </article>
   );
 }
