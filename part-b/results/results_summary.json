@@ -7,9 +7,7 @@
     "successful_api_calls": 15,
     "avg_input_tokens": 1127.73,
     "avg_output_tokens": 172.13,
-    "avg_latency_s": 0.62,
-    "estimated_cost_per_1000_usd": 0.2724,
-    "estimated_cost_per_1000_inr": 23.16
+    "avg_latency_s": 0.62
   },
   "improved": {
     "questions": 15,
@@ -19,8 +17,6 @@
     "successful_api_calls": 13,
     "avg_input_tokens": 272.13,
     "avg_output_tokens": 121.27,
-    "avg_latency_s": 0.45,
-    "estimated_cost_per_1000_usd": 0.1136,
-    "estimated_cost_per_1000_inr": 9.65
+    "avg_latency_s": 0.45
   }
 }
