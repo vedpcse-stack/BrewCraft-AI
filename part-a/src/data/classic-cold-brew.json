@@ -1,0 +1,70 @@
+{
+  "id": "classic-cold-brew",
+  "name": "Daily Brew Classic Cold Brew",
+  "size": "200 ml × 6 pack",
+  "price": 540,
+  "mrp": 600,
+  "currency": "INR",
+  "image": "/images/classic-cold-brew.svg",
+  "imageAlt": "Illustrated bottle of Daily Brew Classic Cold Brew",
+  "summary": "Ready-to-drink cold brew, steeped slowly and packed as six 200 ml bottles.",
+  "benefits": [
+    {
+      "title": "Steeped 12–16 hours",
+      "text": "Coarse coffee sits in cold water long enough to taste smooth rather than sharp."
+    },
+    {
+      "title": "Pour and drink",
+      "text": "No grinder, filter, or kettle. Keep the pack cold and pour a bottle when you want it."
+    },
+    {
+      "title": "Six bottles in the pack",
+      "text": "Each bottle is 200 ml, so one pack covers six servings."
+    }
+  ],
+  "ingredients": ["Filtered water", "Arabica coffee"],
+  "serving": [
+    "Keep the pack refrigerated.",
+    "Shake the bottle gently, then pour it into a glass.",
+    "Drink it cold. Add ice if you want it colder.",
+    "After you open a bottle, put it back in the fridge and finish it within 7 days."
+  ],
+  "faqs": [
+    {
+      "question": "How much caffeine is in one bottle?",
+      "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine."
+    },
+    {
+      "question": "How should I store it?",
+      "answer": "Keep it refrigerated at 2–6°C. Once a bottle is opened, finish it within 7 days."
+    },
+    {
+      "question": "What is in the pack?",
+      "answer": "Six bottles of classic cold brew. Each bottle is 200 ml."
+    },
+    {
+      "question": "Does the classic cold brew contain milk?",
+      "answer": "No. The ingredients are filtered water and Arabica coffee."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Meera S.",
+      "rating": 5,
+      "title": "Smooth, not bitter",
+      "text": "I keep a bottle in the fridge for the afternoon. It tastes clean, without a burnt edge."
+    },
+    {
+      "author": "Rohit K.",
+      "rating": 4,
+      "title": "Easy on weekdays",
+      "text": "The six-pack is convenient. I shake a bottle and pour it over ice."
+    },
+    {
+      "author": "Asha R.",
+      "rating": 5,
+      "title": "Same taste across the pack",
+      "text": "I did not need any equipment, and the coffee tasted consistent from the first bottle to the last."
+    }
+  ]
+}

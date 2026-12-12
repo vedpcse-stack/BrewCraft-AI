@@ -1,0 +1,3 @@
+id: kb-007
+topic: brewing
+text: To make Daily Brew instant coffee, stir one teaspoon of instant coffee into 180 ml of hot water. Add milk or sugar only if you want them. This hot cup is not the 12–16 hour cold-brew steep.

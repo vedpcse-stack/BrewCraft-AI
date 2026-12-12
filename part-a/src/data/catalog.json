@@ -1,0 +1,13 @@
+{
+  "defaultProductId": "classic-cold-brew",
+  "products": [
+    {
+      "id": "classic-cold-brew",
+      "label": "Classic Cold Brew"
+    },
+    {
+      "id": "hazelnut-cold-brew",
+      "label": "Hazelnut Cold Brew"
+    }
+  ]
+}

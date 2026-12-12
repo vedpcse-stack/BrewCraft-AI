@@ -1,0 +1,70 @@
+{
+  "id": "hazelnut-cold-brew",
+  "name": "Daily Brew Hazelnut Cold Brew",
+  "size": "200 ml × 6 pack",
+  "price": 590,
+  "mrp": 650,
+  "currency": "INR",
+  "image": "/images/hazelnut-cold-brew.svg",
+  "imageAlt": "Illustrated bottle of Daily Brew Hazelnut Cold Brew",
+  "summary": "The same ready-to-drink cold brew with a light hazelnut flavour, in a six-bottle pack.",
+  "benefits": [
+    {
+      "title": "Cold brew first",
+      "text": "Arabica coffee is still the base. Hazelnut is a light flavour on top, not a sweetened drink."
+    },
+    {
+      "title": "Ready in the fridge",
+      "text": "Chill the pack and pour. Nothing to brew before you drink it."
+    },
+    {
+      "title": "Six 200 ml bottles",
+      "text": "The pack size matches the classic cold brew: six single bottles."
+    }
+  ],
+  "ingredients": ["Filtered water", "Arabica coffee", "Natural hazelnut flavour"],
+  "serving": [
+    "Refrigerate the pack before you open it.",
+    "Shake the bottle gently so the flavour is mixed, then pour.",
+    "Serve it cold, on its own or over ice.",
+    "Refrigerate an opened bottle and finish it within 7 days."
+  ],
+  "faqs": [
+    {
+      "question": "How is this different from Classic Cold Brew?",
+      "answer": "Both are ready-to-drink cold brew in a 200 ml × 6 pack. This one includes natural hazelnut flavour."
+    },
+    {
+      "question": "How much caffeine is in one bottle?",
+      "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine."
+    },
+    {
+      "question": "Does it contain nuts?",
+      "answer": "The ingredient list includes natural hazelnut flavour. This page is not a certified allergen label. If you avoid nuts, check the pack you buy."
+    },
+    {
+      "question": "How long does an open bottle last?",
+      "answer": "Keep it refrigerated and finish it within 7 days of opening."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Neha P.",
+      "rating": 5,
+      "title": "Light nutty note",
+      "text": "The hazelnut is noticeable and not syrupy. It still tastes like cold brew."
+    },
+    {
+      "author": "Arjun M.",
+      "rating": 4,
+      "title": "Good over ice",
+      "text": "I pour it over a few ice cubes. The flavour stays even after the ice melts a little."
+    },
+    {
+      "author": "Kabir D.",
+      "rating": 4,
+      "title": "Useful six-pack",
+      "text": "Six bottles last me the work week. I keep the unopened ones in the fridge."
+    }
+  ]
+}

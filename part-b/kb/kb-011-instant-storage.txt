@@ -1,0 +1,3 @@
+id: kb-011
+topic: storage
+text: After opening Daily Brew instant coffee, close the pouch or move it to an airtight jar, keep it away from steam, and finish it within 8 weeks. Whole beans still need an airtight container and should be used within 4 weeks of opening.

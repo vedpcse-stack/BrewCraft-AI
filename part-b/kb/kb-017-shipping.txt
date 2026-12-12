@@ -1,0 +1,3 @@
+id: kb-017
+topic: orders
+text: Daily Brew delivers across India. Shipping costs ₹49 on orders below ₹999 and is free on orders of ₹999 or more. Orders still ship in 1–2 business days, and delivery still takes 3–7 business days depending on pin code.

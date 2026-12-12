@@ -1,0 +1,3 @@
+id: kb-010
+topic: storage
+text: Do not freeze Daily Brew cold brew. Freezing can separate the drink and dull the flavour. After opening, close the cap and put the bottle back in the fridge between pours.

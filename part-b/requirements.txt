@@ -1,0 +1,2 @@
+# Install only what Part B needs. Add a package when the code imports it.
+python-dotenv>=1.0.1

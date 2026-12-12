@@ -1,0 +1,3 @@
+id: kb-008
+topic: brewing
+text: For hot coffee from Daily Brew whole beans, use about 15 g of medium-ground coffee for 250 ml of water. Cold brew still uses a coarse grind and 1 part coffee to 8 parts cold water.

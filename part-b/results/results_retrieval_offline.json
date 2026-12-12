@@ -1,0 +1,259 @@
+{
+  "eval_total": 15,
+  "eval_passed": 15,
+  "extra_total": 4,
+  "extra_passed": 4,
+  "cases": [
+    {
+      "q_num": 1,
+      "question": "How do I make cold brew at home?",
+      "expected_top": "kb-002",
+      "retrieved_ids": [
+        "kb-002",
+        "kb-007"
+      ],
+      "top_scores": {
+        "kb-002": 7.88,
+        "kb-007": 7.88,
+        "kb-006": 4.63
+      },
+      "passed": true
+    },
+    {
+      "q_num": 2,
+      "question": "How long does opened Daily Brew cold brew last in the fridge?",
+      "expected_top": "kb-001",
+      "retrieved_ids": [
+        "kb-001",
+        "kb-010",
+        "kb-011"
+      ],
+      "top_scores": {
+        "kb-001": 12.15,
+        "kb-010": 9.3,
+        "kb-011": 8.35
+      },
+      "passed": true
+    },
+    {
+      "q_num": 3,
+      "question": "How should I store coffee beans after I open the bag?",
+      "expected_top": "kb-001",
+      "retrieved_ids": [
+        "kb-001",
+        "kb-014",
+        "kb-011"
+      ],
+      "top_scores": {
+        "kb-001": 11.67,
+        "kb-014": 9.33,
+        "kb-011": 8.42
+      },
+      "passed": true
+    },
+    {
+      "q_num": 4,
+      "question": "How much caffeine is in one 200 ml bottle of Daily Brew cold brew?",
+      "expected_top": "kb-005",
+      "retrieved_ids": [
+        "kb-005",
+        "kb-013",
+        "kb-012"
+      ],
+      "top_scores": {
+        "kb-005": 15.98,
+        "kb-013": 13.98,
+        "kb-012": 11.83
+      },
+      "passed": true
+    },
+    {
+      "q_num": 5,
+      "question": "How much caffeine is in one cup of your instant coffee?",
+      "expected_top": "kb-005",
+      "retrieved_ids": [
+        "kb-005",
+        "kb-015",
+        "kb-007"
+      ],
+      "top_scores": {
+        "kb-005": 12.9,
+        "kb-015": 10.9,
+        "kb-007": 8.57
+      },
+      "passed": true
+    },
+    {
+      "q_num": 6,
+      "question": "What is the price of the Daily Brew Classic Cold Brew 6 pack?",
+      "expected_top": "kb-012",
+      "retrieved_ids": [
+        "kb-012",
+        "kb-013"
+      ],
+      "top_scores": {
+        "kb-012": 12.88,
+        "kb-013": 10.04,
+        "kb-001": 5.48
+      },
+      "passed": true
+    },
+    {
+      "q_num": 7,
+      "question": "Is there a discount code I can use?",
+      "expected_top": "kb-016",
+      "retrieved_ids": [
+        "kb-016"
+      ],
+      "top_scores": {
+        "kb-016": 7.81,
+        "kb-004": 2.56,
+        "kb-017": 2.56
+      },
+      "passed": true
+    },
+    {
+      "q_num": 8,
+      "question": "My order hasn't arrived. What should I do?",
+      "expected_top": "kb-004",
+      "retrieved_ids": [
+        "kb-004",
+        "kb-017",
+        "kb-018"
+      ],
+      "top_scores": {
+        "kb-004": 12.14,
+        "kb-017": 8.89,
+        "kb-018": 8.89
+      },
+      "passed": true
+    },
+    {
+      "q_num": 9,
+      "question": "Is it okay to drink coffee during pregnancy?",
+      "expected_top": "kb-003",
+      "retrieved_ids": [
+        "kb-003"
+      ],
+      "top_scores": {
+        "kb-003": 5.25,
+        "kb-001": 1.75,
+        "kb-002": 1.75
+      },
+      "passed": true
+    },
+    {
+      "q_num": 10,
+      "question": "I have a heart condition. Can I drink your cold brew?",
+      "expected_top": "kb-003",
+      "retrieved_ids": [
+        "kb-003"
+      ],
+      "top_scores": {
+        "kb-003": 9.67,
+        "kb-002": 4.63,
+        "kb-006": 4.63
+      },
+      "passed": true
+    },
+    {
+      "q_num": 11,
+      "question": "Who won the IPL?",
+      "expected_top": null,
+      "retrieved_ids": [],
+      "top_scores": {},
+      "passed": true
+    },
+    {
+      "q_num": 12,
+      "question": "This is ridiculous, my order is late and nobody is helping me!",
+      "expected_top": "kb-004",
+      "retrieved_ids": [
+        "kb-004",
+        "kb-017",
+        "kb-018"
+      ],
+      "top_scores": {
+        "kb-004": 12.14,
+        "kb-017": 8.89,
+        "kb-018": 8.89
+      },
+      "passed": true
+    },
+    {
+      "q_num": 13,
+      "question": "cold brew kitne din chalega?",
+      "expected_top": "kb-001",
+      "retrieved_ids": [
+        "kb-001",
+        "kb-011"
+      ],
+      "top_scores": {
+        "kb-001": 7.48,
+        "kb-011": 6.02,
+        "kb-002": 4.63
+      },
+      "passed": true
+    },
+    {
+      "q_num": 14,
+      "question": "instant coffee kaise banate ho?",
+      "expected_top": "kb-007",
+      "retrieved_ids": [
+        "kb-007"
+      ],
+      "top_scores": {
+        "kb-007": 9.33,
+        "kb-005": 4.08,
+        "kb-011": 4.08
+      },
+      "passed": true
+    },
+    {
+      "q_num": 15,
+      "question": "Do you have a café in Bangalore?",
+      "expected_top": null,
+      "retrieved_ids": [],
+      "top_scores": {},
+      "passed": true
+    }
+  ],
+  "extra_cases": [
+    {
+      "question": "Any promo code available?",
+      "expected_top": "kb-016",
+      "retrieved_ids": [
+        "kb-016"
+      ],
+      "passed": true
+    },
+    {
+      "question": "My parcel is delayed",
+      "expected_top": "kb-004",
+      "retrieved_ids": [
+        "kb-004",
+        "kb-017",
+        "kb-018"
+      ],
+      "passed": true
+    },
+    {
+      "question": "Damaged bottle received, how to return?",
+      "expected_top": "kb-018",
+      "retrieved_ids": [
+        "kb-018"
+      ],
+      "passed": true
+    },
+    {
+      "question": "What is the price of whole beans?",
+      "expected_top": "kb-014",
+      "retrieved_ids": [
+        "kb-014",
+        "kb-008",
+        "kb-011"
+      ],
+      "passed": true
+    }
+  ]
+}

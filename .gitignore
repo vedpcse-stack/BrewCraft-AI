@@ -1,0 +1,32 @@
+# Secrets — never commit real environment files
+.env
+.env.*
+!.env.example
+
+# Part A
+part-a/node_modules/
+part-a/dist/
+part-a/.vite/
+
+# Part B
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.python-version
+
+# Generic build outputs
+dist/
+build/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs that may contain request payloads
+*.log
+
+# Assignment file
+assignment.pdf
